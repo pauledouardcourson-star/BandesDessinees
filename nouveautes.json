@@ -1,0 +1,64 @@
+{
+ "date": "13/12/2026",
+ "series": {
+  "Alix|FR": {
+   "texte": "T44 et T45 « Le secret de César » (14/10/2026)",
+   "tomes": [
+    44,
+    45
+   ],
+   "ajour": 0
+  },
+  "Alix Senator|FR": {
+   "texte": "T17 « Le Maître des masques » (20/05/2026)",
+   "tomes": [
+    17
+   ],
+   "ajour": 0
+  },
+  "Golden City|FR": {
+   "texte": "T17 « Métamorphose » (sept. 2026)",
+   "tomes": [
+    17
+   ],
+   "ajour": 0
+  },
+  "IR$|FR": {
+   "texte": "",
+   "tomes": [],
+   "ajour": 1
+  },
+  "Lady S|FR": {
+   "texte": "",
+   "tomes": [],
+   "ajour": 1
+  },
+  "Largo Winch|FR": {
+   "texte": "",
+   "tomes": [],
+   "ajour": 1
+  },
+  "Le petit theatre des operations 4 et 5|FR": {
+   "texte": "T6 (date non confirmée)",
+   "tomes": [
+    6
+   ],
+   "ajour": 0
+  },
+  "Tango|FR": {
+   "texte": "",
+   "tomes": [],
+   "ajour": 1
+  },
+  "XIII|FR": {
+   "texte": "",
+   "tomes": [],
+   "ajour": 1
+  },
+  "XIII Mystery et Trilogy|FR": {
+   "texte": "Trilogy Sheridan T1 « Sept jours en août » (23/10/2026)",
+   "tomes": [],
+   "ajour": 0
+  }
+ }
+}
